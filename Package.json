@@ -1,0 +1,9 @@
+{
+    "name": "trend-pulse-p4",
+    "version": "1.0.0",
+    "description": "Async Post Processor",
+    "main": "index.js",
+    "type": "module",
+    "author": "Kenana",
+    "license": "MIT"
+}
